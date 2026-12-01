@@ -1,0 +1,30 @@
+.hero { position: relative; isolation: isolate; background: var(--navy); color: white; }
+.hero-inner { min-height: clamp(32rem, 44vw, 45rem); display: flex; align-items: center; padding-block: 4rem; }
+.hero-photo { position: absolute; inset: 0 0 0 37%; z-index: -1; }
+.hero-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 57%; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, var(--navy), #142635e8 12%, #14263555 45%, transparent 70%); }
+.hero-copy { max-width: 39rem; }
+.hero .eyebrow, .quote .eyebrow { color: #ffa876; }
+.hero h1 { max-width: 12.5ch; font-size: clamp(2.7rem, 5vw, 5rem); line-height: 1; letter-spacing: -.055em; }
+.hero-copy > p:not(.eyebrow) { margin-top: 1.4rem; font-size: clamp(1.1rem, 2vw, 1.36rem); color: #e2e9ed; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin-top: 1.7rem; }
+.text-link { font-weight: 650; }
+.text-link span { margin-left: .35rem; }
+.quick-band { background: white; border-bottom: 1px solid var(--line); }
+.quick-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+.quick-grid > div { padding: 1.15rem .8rem; text-align: center; font-weight: 700; }
+.quick-grid > div + div { border-left: 1px solid var(--line); }
+.quick-grid span { color: var(--rust); margin-right: .35rem; }
+@media (max-width: 57rem) {
+  .hero-photo { inset-inline-start: 24%; }
+  .hero-photo::after { background: linear-gradient(90deg, var(--navy), #142635c9 45%, #14263535); }
+}
+@media (max-width: 40rem) {
+  .hero { display: flex; flex-direction: column; }
+  .hero-inner { min-height: 0; padding-block: 2.4rem 2.1rem; order: -1; }
+  .hero-photo { position: relative; inset: auto; aspect-ratio: 16 / 10; }
+  .hero-photo::after { background: linear-gradient(180deg, #14263530, transparent 35%); }
+  .quick-grid { grid-template-columns: 1fr; }
+  .quick-grid > div { text-align: left; padding: .65rem 0; }
+  .quick-grid > div + div { border-left: 0; border-top: 1px solid var(--line); }
+}

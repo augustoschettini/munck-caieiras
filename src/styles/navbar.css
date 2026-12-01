@@ -1,0 +1,17 @@
+.header { background: white; position: sticky; top: 0; z-index: 5; box-shadow: 0 1px 0 #18263416; }
+.nav-bar { min-height: 5rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; font-weight: 850; line-height: 1.07; white-space: nowrap; }
+.brand img { object-fit: contain; }
+.brand strong { color: var(--rust); }
+.brand small { display: block; font-size: .58rem; letter-spacing: .12em; margin-top: .32rem; color: var(--muted); }
+.nav-bar nav { display: flex; align-items: center; gap: clamp(.8rem, 2.2vw, 2rem); font-weight: 650; }
+.nav-bar nav a { text-decoration: none; }
+.nav-bar nav a:hover:not(.button) { text-decoration: underline; }
+.menu-button { background: white; border: 1px solid var(--line); border-radius: .3rem; color: var(--ink); padding: .5rem .7rem; }
+@media (max-width: 52rem) {
+  .header { position: relative; }
+  .nav-bar { flex-wrap: wrap; padding-block: .65rem; }
+  .nav-bar nav { width: 100%; flex-wrap: wrap; align-items: flex-start; padding-block: .5rem; }
+  .nav-bar.is-enhanced nav { flex-direction: column; }
+  section[id] { scroll-margin-top: 1rem; }
+}

@@ -1,0 +1,12 @@
+.quote { background: var(--navy); color: white; }
+.quote-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 5rem); }
+.quote h2 + p { color: #d5dfe5; margin-top: 1rem; max-width: 38ch; }
+.quote form { display: grid; gap: .45rem; background: white; color: var(--ink); border-radius: .55rem; padding: clamp(1rem, 3vw, 1.7rem); }
+.quote label { font-weight: 700; }
+.quote input, .quote select, .quote textarea { width: 100%; min-width: 0; padding: .55rem .7rem; margin-bottom: .45rem; border: 1px solid #87959d; border-radius: .25rem; background: white; color: var(--ink); }
+.quote textarea { resize: vertical; }
+.quote small { color: var(--muted); }
+.quote output:not(:empty) { color: var(--green); font-weight: 700; }
+.footer { padding-block: 1.4rem; background: var(--deep); color: #e3ebef; }
+.footer-inner { display: flex; justify-content: space-between; align-items: baseline; gap: .5rem 1rem; flex-wrap: wrap; }
+@media (max-width: 48rem) { .quote-grid { grid-template-columns: 1fr; } }

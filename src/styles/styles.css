@@ -1,0 +1,43 @@
+@import url("./navbar.css");
+@import url("./hero.css");
+@import url("./sections.css");
+@import url("./quote.css");
+
+:root {
+  color-scheme: light;
+  --navy: #142635;
+  --deep: #0f202d;
+  --ink: #192b3a;
+  --muted: #52616d;
+  --orange: #ff8848;
+  --rust: #a94719;
+  --paper: #faf8f4;
+  --line: #e1e1dc;
+  --green: #286347;
+  font: 16px/1.6 "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body, figure, h1, h2, h3, p, dl, dd { margin: 0; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: .24em; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid #167db9; outline-offset: 4px; }
+html { scroll-behavior: smooth; }
+section[id] { scroll-margin-top: 5.6rem; }
+.container { width: min(100% - 3rem, 75rem); margin-inline: auto; }
+.section { padding-block: clamp(3.5rem, 7vw, 6.25rem); }
+h1, h2, h3 { font-family: "Arial", system-ui, sans-serif; line-height: 1.07; }
+h2 { font-size: clamp(2rem, 4.2vw, 3.6rem); letter-spacing: -.045em; }
+h3 { font-size: 1.28rem; letter-spacing: -.025em; }
+.eyebrow { display: flex; align-items: center; gap: .6rem; color: var(--rust); font-weight: 750; text-transform: uppercase; letter-spacing: .14em; font-size: .76rem; margin-bottom: 1rem; }
+.eyebrow span { width: 1.45rem; height: 2px; background: currentColor; }
+.button { display: inline-flex; justify-content: center; align-items: center; gap: .75rem; padding: .8rem 1.12rem; background: var(--orange); color: var(--deep); border: 1px solid transparent; border-radius: .3rem; font-weight: 750; text-decoration: none; }
+.button:hover { background: #ffab76; }
+.skip { position: fixed; z-index: 10; left: 1rem; top: 1rem; transform: translateY(-200%); background: white; padding: .6rem 1rem; }
+.skip:focus { transform: none; }
+@media (max-width: 40rem) { .container { width: calc(100% - 2rem); } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
