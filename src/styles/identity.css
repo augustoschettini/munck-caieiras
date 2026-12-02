@@ -1,0 +1,104 @@
+/* Munk Caieiras — sistema visual inspirado no portfólio corporativo. */
+:root {
+  --white:#FFFFFF; --black:#000000; --blue:#11358E; --green:#009141;
+  --teal:#006F77; --orange:#FF5B00; --yellow:#FFD600;
+  --navy:var(--blue); --deep:#09245f; --ink:#142038; --muted:#4d596b;
+  --rust:var(--blue); --paper:var(--white); --line:#d9e1ef;
+  --surface:#f4f7fb; --green-surface:#edf7f1;
+  font-family:Arial, "Segoe UI", system-ui, sans-serif;
+}
+body { background:var(--white); }
+:focus-visible {outline:3px solid var(--orange);outline-offset:4px;}
+h1,h2,h3 {font-family:"Arial", "Segoe UI", system-ui,sans-serif;}
+h2 {color:var(--blue);font-size:clamp(2rem,3.9vw,3.3rem);letter-spacing:-.045em;}
+h3 {color:var(--blue);}
+.eyebrow {color:var(--blue);letter-spacing:.16em;}
+.eyebrow span {background:var(--orange);width:1.7rem;height:3px;}
+.button {background:var(--yellow);color:var(--black);border:1px solid transparent;border-radius:0;padding:.9rem 1.3rem;font-weight:800;}
+.button:hover {background:var(--orange);color:var(--black);}
+.header {box-shadow:none;border-bottom:1px solid var(--line);}
+.nav-bar {min-height:6rem;}
+.brand img {width:clamp(145px,16vw,220px);height:auto;}
+.nav-bar nav {gap:clamp(.7rem,1.5vw,1.5rem);font-size:.9rem;color:var(--blue);}
+.nav-cta {background:var(--blue);color:white;}
+.nav-cta:hover {background:var(--teal);color:white;}
+.menu-button {border-radius:0;border-color:var(--blue);color:var(--blue);font-weight:700;}
+.hero {background:var(--blue);}
+.hero-inner {min-height:clamp(34rem,46vw,43rem);padding-block:5rem 6rem;}
+.hero-copy {max-width:38rem;}
+.hero h1 {font-size:clamp(2.7rem,4.7vw,4.65rem);max-width:13ch;font-weight:700;letter-spacing:-.045em;}
+.hero .eyebrow,.quote .eyebrow {color:var(--yellow);}
+.hero-copy > p:not(.eyebrow){color:white;font-weight:500;}
+.hero-photo {inset:0 0 0 35%;}
+.hero-photo img {object-position:55% 53%;}
+.hero-photo::after {background:linear-gradient(90deg,#11358e 0%,#11358eee 15%,#11358e60 48%,transparent 80%);}
+.hero::after,.quote::after {content:"";position:absolute;bottom:0;left:0;right:0;height:10px;background:linear-gradient(120deg,var(--green) 0 31%,var(--teal) 31% 52%,var(--blue) 52% 74%,var(--orange) 74% 89%,var(--yellow) 89%);pointer-events:none;}
+.text-link {color:white;text-decoration-color:var(--yellow);}
+.quick-band {background:var(--deep);color:white;border:0;}
+.quick-grid > div {display:flex;align-items:center;justify-content:center;gap:.55rem;padding:1.15rem .7rem;line-height:1.4;font-size:.93rem;}
+.quick-grid > div + div {border-color:#ffffff30;}
+.quick-grid span {display:inline-flex;align-items:center;color:var(--yellow);gap:.2rem;margin:0;}
+.quick-grid svg {width:23px;height:23px;}
+.section-heading {grid-template-columns:1.1fr .9fr;align-items:end;gap:1rem 3.3rem;}
+.service-intro {font-size:.96rem;}
+.service-grid {align-items:start;gap:1.4rem;}
+.service-card {border-radius:0;border:1px solid var(--line);border-bottom:3px solid var(--blue);}
+.service-card > img {aspect-ratio:16/9;object-position:center 55%;}
+.service-card:nth-child(2)>img {object-position:50% 50%;}
+.service-card:nth-child(6)>img {object-position:50% 52%;}
+.service-copy {padding:1.25rem 1.3rem 1.4rem;}
+.symbol {width:2.5rem;height:2.5rem;border-radius:0;background:var(--blue);color:white;margin-bottom:.9rem;}
+.service-copy h3 {font-size:1.35rem;line-height:1.18;}
+.service-applications summary {color:var(--blue);}
+.service-applications summary:hover {text-decoration:underline;}
+.service-applications li::marker {color:var(--orange);}
+.company {background:var(--surface);border-top:1px solid var(--line);}
+.company figure img,.recycle figure img {border-radius:0;}
+.company figure {position:relative;}
+.company figure::after {content:"";position:absolute;bottom:0;left:0;width:55%;height:7px;background:linear-gradient(120deg,var(--blue) 0 45%,var(--teal) 45% 75%,var(--green) 75%);}
+.company-copy > p.company-tagline {border-left:4px solid var(--orange);color:var(--blue);}
+.company-group > h3,#titulo-beneficios,#titulo-etapas {font-size:clamp(1.5rem,2.8vw,2rem);letter-spacing:-.03em;}
+.segment-grid {gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);}
+.segment-card {border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0;min-height:7rem;}
+.company-icon,.difference-icon {color:var(--blue);width:2.25rem;height:2.25rem;}
+.differences {grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
+.difference-card {border-radius:0;border:1px solid var(--line);border-top:3px solid var(--blue);text-align:left;padding:1.3rem;}
+.difference-card dt {justify-items:start;align-content:start;color:var(--blue);}
+.difference-card dd {font-size:.95rem;}
+.recycle {background:var(--green-surface);border-top:6px solid var(--green);}
+.recycle h2,.recycle h3,.recycle .eyebrow,.beneficios-reciclagem h4 {color:var(--teal);}
+.recycle .eyebrow span {background:var(--green);}
+.materials > div,.beneficios-reciclagem > li {border-radius:0;background:white;border-top:3px solid var(--green);}
+.beneficios-reciclagem {grid-template-columns:repeat(3,minmax(0,1fr));}
+.beneficios-reciclagem img {filter:none;}
+.beneficios-reciclagem h4 {font-size:1.18rem;}
+.process {counter-reset:etapa;list-style:none;gap:0;}
+.process li {counter-increment:etapa;border-radius:0;border-color:#c7ddd2;border-right:0;min-height:7rem;background:white;color:var(--teal);}
+.process li:last-child {border-right:1px solid #c7ddd2;}
+.process li::before {content:counter(etapa,decimal-leading-zero);display:block;color:var(--green);font-size:1.65rem;font-weight:800;line-height:1.1;margin-bottom:.6rem;}
+#operacoes {display:block;}
+.gallery figure {border-radius:0;border-bottom:3px solid var(--blue);}
+.gallery img {border-radius:0;object-position:center 50%;aspect-ratio:4/3;}
+.gallery figcaption {color:var(--blue);display:flex;align-items:center;justify-content:space-between;gap:1rem;}
+.gallery a:hover img {filter:brightness(.92);}
+.quote {position:relative;background:var(--blue);}
+.quote h2 {color:white;}
+.contact-grid {display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(2rem,7vw,6rem);align-items:center;}
+.contact-grid p:not(.eyebrow){color:white;margin-top:1.2rem;max-width:50ch;}
+.contact-links {display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem;}
+.secondary-button {background:white;color:var(--blue);}
+.contact-info {display:grid;gap:.5rem;margin-top:1.6rem;overflow-wrap:anywhere;}
+.portfolio-link {display:grid;grid-template-columns:minmax(90px,145px) 1fr;gap:1.25rem;align-items:center;padding:1rem;border:1px solid #ffffff55;text-decoration:none;color:white;}
+.portfolio-link img {width:100%;height:auto;}
+.portfolio-link strong {display:block;font-size:1.5rem;line-height:1.1;}
+.portfolio-link span {display:block;margin-top:.5rem;color:var(--yellow);font-weight:700;}
+.portfolio-link:hover {border-color:var(--yellow);}
+.footer {background:var(--deep);color:white;}
+@media(max-width:58rem){.header{position:relative;}.nav-bar{flex-wrap:wrap;padding-block:.6rem;min-height:5rem;}.nav-bar nav{width:100%;flex-wrap:wrap;align-items:flex-start;padding:.8rem 0;}.nav-bar.is-enhanced nav{flex-direction:column;}.nav-bar nav a{padding:.4rem 0;}.nav-bar nav .nav-cta{padding:.75rem 1.1rem;}.hero-photo{inset-inline-start:25%;}.hero-photo::after{background:linear-gradient(90deg,var(--blue),#11358ed9 40%,#11358e30);}.differences,.beneficios-reciclagem{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:48rem){.contact-grid{grid-template-columns:1fr;}.portfolio-link{max-width:450px;}.section-heading{grid-template-columns:1fr;gap:1rem;}}
+@media(max-width:40rem){.hero-inner{min-height:0;padding-block:2.5rem 2rem;}.hero-photo{inset:auto;aspect-ratio:16/11;}.hero-photo::after{background:linear-gradient(180deg,#11358e22,transparent 30%);}.hero h1{font-size:clamp(2.45rem,10vw,3.35rem);}.hero::after{height:7px;}.quick-grid > div{justify-content:flex-start;padding:.8rem 0;}.quick-grid > div + div{border-top:1px solid #ffffff30;}.service-grid,.gallery,.differences,.beneficios-reciclagem,.process{grid-template-columns:1fr;}.process li{min-height:0;border-right:1px solid #c7ddd2;}.contact-links{flex-direction:column;align-items:stretch;}.company-group{margin-top:2.5rem;}.section{padding-block:3.4rem;}}
+@media(min-width:641px){.hero h1{max-width:16ch;font-size:clamp(2.6rem,4.3vw,4.1rem);}.hero-copy{max-width:39rem;}.hero-inner{min-height:clamp(32rem,44vw,40rem);}}
+/* HTML dimension attributes reserve layout; CSS explicitly controls rendered height. */
+.service-card > img,.company figure img,.recycle figure img,.gallery img {height:auto;}
+.service-card > img {aspect-ratio:16/9;}
+.company figure img,.recycle figure img,.gallery img {aspect-ratio:4/3;}
